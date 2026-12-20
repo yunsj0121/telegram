@@ -13,7 +13,8 @@ concurrency:
 
 jobs:
   relay:
-    if: vars.RELAY_ENABLED == 'true'
+    # Disabled while direct bot posting replaces the user-account relay.
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
